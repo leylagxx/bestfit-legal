@@ -34,11 +34,11 @@
     <div class="container" style="text-align:center;">
       <span class="eyebrow reveal"><span class="dot"></span> Поддержка</span>
       <h1 class="reveal" style="font-size:44px;margin:16px 0 14px;">Мы на&nbsp;связи</h1>
-      <p class="lead reveal" style="margin:0 auto 28px;">Есть вопрос или нужна помощь? Напишите или позвоните — отвечаем в течение рабочего дня.</p>
+      <p class="lead reveal" style="margin:0 auto 28px;">Есть вопрос или нужна помощь? Мы на связи 24/7 - напишите в WhatsApp или позвоните, и решим вопрос вместе.</p>
       <div class="hero-cta reveal" style="justify-content:center;">
-        <a class="btn btn-primary" href="mailto:bestfit360@gmail.com">Написать на почту</a>
-        <a class="btn btn-ghost" href="https://wa.me/77022449944">WhatsApp</a>
-        <a class="btn btn-ghost" href="tel:+77022449944">+7 702 244 99 44</a>
+        <a class="btn btn-primary" data-support="whatsapp">Написать в WhatsApp</a>
+        <a class="btn btn-ghost" data-support="phone"></a>
+        <a class="btn btn-ghost" href="mailto:bestfit360@gmail.com">Написать на почту</a>
       </div>
     </div>
   </section>
@@ -71,8 +71,8 @@
 
       <div class="card reveal" style="margin-top:32px;text-align:center;">
         <h3>Контакты</h3>
-        <p style="margin-top:8px;">Email: <a href="mailto:bestfit360@gmail.com">bestfit360@gmail.com</a></p>
-        <p>Телефон / WhatsApp: <a href="tel:+77022449944">+7 702 244 99 44</a></p>
+        <p style="margin-top:8px;">Поддержка 24/7: <a data-support="whatsapp">WhatsApp</a> · <a data-support="phone"></a></p>
+        <p>Email: <a href="mailto:bestfit360@gmail.com">bestfit360@gmail.com</a></p>
         <p>Документы: <a href="privacy.html">Политика конфиденциальности</a> · <a href="terms.html">Условия использования</a> · <a href="offer.html">Договор оферты</a></p>
       </div>
     </div>
@@ -101,7 +101,8 @@
             <li><a href="terms.html">Условия использования</a></li>
             <li><a href="offer.html">Договор оферты</a></li>
             <li><a href="mailto:bestfit360@gmail.com">bestfit360@gmail.com</a></li>
-            <li><a href="tel:+77022449944">+7 702 244 99 44</a></li>
+            <li><a data-support="whatsapp">WhatsApp поддержки</a></li>
+            <li><a data-support="phone"></a></li>
           </ul>
         </div>
       </div>
@@ -119,5 +120,6 @@
       els.forEach(function (e) { io.observe(e); });
     })();
   </script>
+  <script src="assets/support.js" defer></script>
 </body>
 </html>

@@ -315,3 +315,40 @@ h1, h2 {
   .gallery-track img { width: 72vw; }
   .container { padding: 0 16px; }
 }
+
+/* ---------- Support (номер и ссылки заполняет assets/support.js) ---------- */
+.support-block .section-head { margin-bottom: 32px; }
+.support-cta { justify-content: center; }
+
+.support-fab {
+  position: fixed; z-index: 60;
+  right: calc(20px + env(safe-area-inset-right, 0px));
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  width: 58px; height: 58px; border-radius: 50%;
+  background: #25D366; color: #fff;
+  display: grid; place-items: center;
+  box-shadow: 0 12px 28px -8px rgba(37, 211, 102, 0.6), 0 4px 12px rgba(14, 27, 31, 0.16);
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.support-fab:hover, .support-fab:focus-visible { color: #fff; transform: translateY(-2px); box-shadow: 0 16px 34px -8px rgba(37, 211, 102, 0.7), 0 6px 14px rgba(14, 27, 31, 0.2); }
+.support-fab:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+.support-fab svg { width: 30px; height: 30px; }
+.support-fab-label {
+  position: absolute; right: calc(100% + 12px); top: 50%;
+  transform: translate(6px, -50%); opacity: 0; pointer-events: none;
+  white-space: nowrap; background: var(--heading); color: #fff;
+  font-family: "Manrope", sans-serif; font-size: 13px; font-weight: 700;
+  padding: 8px 13px; border-radius: 11px; box-shadow: var(--shadow);
+  transition: opacity .15s ease, transform .15s ease;
+}
+@media (hover: hover) {
+  .support-fab:hover .support-fab-label, .support-fab:focus-visible .support-fab-label { opacity: 1; transform: translate(0, -50%); }
+}
+@media (hover: none) { .support-fab-label { display: none; } }
+@media (prefers-reduced-motion: reduce) { .support-fab, .support-fab-label { transition: none; } }
+@media (max-width: 900px) {
+  /* копирайт внизу футера не уходит под кнопку */
+  .has-support-fab .footer-bottom { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px)); }
+  .support-fab { width: 54px; height: 54px; right: calc(16px + env(safe-area-inset-right, 0px)); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+  .support-fab svg { width: 28px; height: 28px; }
+}
