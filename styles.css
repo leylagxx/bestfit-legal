@@ -179,6 +179,12 @@ h1, h2 {
 .card .ico svg { width: 26px; height: 26px; }
 .card h3 { font-size: 19px; margin: 0 0 8px; font-weight: 800; }
 .card p { margin: 0; color: var(--muted); font-size: 15px; }
+.card-wide { grid-column: 1 / -1; display: flex; align-items: flex-start; gap: 22px; color: inherit; }
+.card-wide .ico { flex: 0 0 auto; margin-bottom: 0; }
+.card-wide p { max-width: 760px; }
+.card-wide .more { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 800; font-size: 15px; color: var(--teal); }
+.card-wide .more svg { width: 18px; height: 18px; transition: transform .15s ease; }
+.card-wide:hover .more svg { transform: translateX(4px); }
 
 /* role cards on the home page */
 .role-card { display: flex; flex-direction: column; padding: 36px; }
@@ -302,6 +308,8 @@ h1, h2 {
   .hero .promo { max-width: 300px; }
 
   .cards, .cards.two, .steps { grid-template-columns: 1fr; }
+  .card-wide { display: block; }
+  .card-wide .ico { margin-bottom: 18px; }
   .split { grid-template-columns: 1fr; gap: 36px; }
   .split-media, .split.reverse .split-media { order: 2; }
   .split h2, .section-head h2, .cta-band h2 { font-size: 30px; }
