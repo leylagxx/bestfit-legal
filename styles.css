@@ -99,6 +99,12 @@ h1, h2 {
 .hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 56px; align-items: center; }
 .hero h1 { font-size: 60px; margin: 0 0 22px; }
 .hero .lead { font-size: 19px; color: var(--muted); margin: 0 0 32px; max-width: 540px; }
+.hero-sub {
+  display: inline-flex; align-items: center; gap: 10px; margin: -6px 0 20px;
+  font-family: var(--display); font-weight: 800; font-size: 24px; line-height: 1.2; color: var(--teal);
+}
+.hero-sub svg { width: 22px; height: 22px; flex: 0 0 auto; transition: transform .15s ease; }
+.hero-sub:hover svg { transform: translateX(4px); }
 .hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
 .trust { margin-top: 22px; font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
 .trust svg { width: 18px; height: 18px; color: var(--teal); }
@@ -291,6 +297,7 @@ h1, h2 {
   .hero { padding: 48px 0 56px; }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .hero h1 { font-size: 38px; }
+  .hero-sub { font-size: 20px; margin: -8px 0 16px; }
   .hero-center h1 { font-size: 34px; }
   .hero .promo { max-width: 300px; }
 
